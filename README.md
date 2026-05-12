@@ -52,3 +52,13 @@ python scripts/validate_opportunities.py data/processed/example.json
 ```
 
 The validator intentionally skips `data/processed/opportunity-template.json`.
+
+## Raw Evidence Collection
+
+Collect raw evidence only:
+
+```powershell
+python scripts/collect_evidence.py --query "llm deployment pain" --limit 25
+```
+
+This writes JSONL snapshots into `data/raw/`. It does not create opportunity records, assign scores, or generate business ideas.
