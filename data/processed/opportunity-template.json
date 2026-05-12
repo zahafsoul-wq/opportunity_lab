@@ -1,0 +1,28 @@
+{
+  "id": "OPP-0000",
+  "title": "",
+  "status": "draft",
+  "decision_label": "KILL",
+  "summary": "",
+  "target_user": "",
+  "problem_statement": "",
+  "category": "",
+  "evidence": [],
+  "claims": [],
+  "competitors": [],
+  "monetization_paths": [],
+  "score": {
+    "pain_intensity": 0,
+    "evidence_quality": 0,
+    "competition_gap": 0,
+    "open_source_adoption_potential": 0,
+    "monetization_path": 0,
+    "build_feasibility": 0,
+    "weighted_total": 0
+  },
+  "validation_plan": [],
+  "kill_criteria": [],
+  "next_steps": [],
+  "created_at": "",
+  "updated_at": ""
+}
